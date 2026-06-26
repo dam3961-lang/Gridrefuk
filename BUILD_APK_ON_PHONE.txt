@@ -1,0 +1,29 @@
+Build the APK using only your phone
+===================================
+
+You do not need Android Studio for this method. You use GitHub Actions to build the APK online.
+
+1. On your phone, unzip this project.
+2. Go to github.com in Chrome and sign in.
+3. Create a new repository, for example: GridRefUK.
+4. Upload the contents of the GridRefUKAndroid folder to the repository.
+   Important: upload the folder contents, not the ZIP itself.
+5. Open the repository on GitHub.
+6. Tap the Actions tab.
+7. Select Build Debug APK.
+8. Tap Run workflow.
+9. Wait for the build to finish.
+10. Open the finished workflow run.
+11. Scroll to Artifacts.
+12. Download GridRefUK-debug-apk.
+13. Unzip the downloaded artifact on your phone.
+14. Install app-debug.apk.
+
+Android may warn that the APK is from an unknown source. That is normal for a debug APK you built yourself.
+
+If GitHub asks you to enable Actions, allow it for this repository.
+
+If the upload is awkward from a phone:
+- Install the GitHub app, or
+- Use Chrome in Desktop site mode, or
+- Upload the ZIP to Google Drive and use a computer once to push it to GitHub.
